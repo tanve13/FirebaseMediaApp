@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587468148380",
+    "project_id": "fir-mediaapp-469a2",
+    "storage_bucket": "fir-mediaapp-469a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587468148380:android:2dc76343084c72d3a62759",
+        "android_client_info": {
+          "package_name": "com.tanveer.firebasemediaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAdXs0an1kMwuetkCbp7i-zU902Hnehm0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
